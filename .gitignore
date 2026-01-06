@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.env.*
+
+# Runtime state and data – do not commit per-chat/topic history
+state/
+
+
